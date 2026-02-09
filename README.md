@@ -1,111 +1,86 @@
+# State Bank of India (SBI) - Redesigned 🏦
 
-# 🍽️ DineFlow - Modern Restaurant Operating System
+![SBI Logo](https://upload.wikimedia.org/wikipedia/commons/c/cc/SBI-logo.svg)
 
-![React](https://img.shields.io/badge/React-19.0-blue?style=for-the-badge&logo=react)
-![Vite](https://img.shields.io/badge/Vite-7.0-purple?style=for-the-badge&logo=vite)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css)
-
-> **"Manage your Restaurant with ease."**
-
-DineFlow is a modern, responsive landing page for a next-generation restaurant management platform. It features a stunning, interactive "tinny dots" animation in the hero section and a clean, glassmorphism-inspired UI.
+> **Experience the Future of Digital Banking.** A modern, secure, and visually stunning redesign of India's largest bank, built for the next generation.
 
 ---
 
-## ✨ Features
+## 🚀 Overview
 
--   **🎨 Interactive Dot Grid**: A custom, high-performance HTML5 Canvas animation that reacts to mouse movement with fluid wave effects and dynamic gradients.
--   **💎 Glassmorphism UI**: Modern, translucent card designs with backdrop blur effects.
--   **📱 Fully Responsive**: Optimized for Desktop, Tablet, and Mobile devices.
--   **🚀 Performance**: Built with Vite for instant server start and lightning-fast HMR (Hot Module Replacement).
--   **📊 Data Visualization**: Custom CSS-only animated charts and KPI cards.
+This project reimagines the official SBI Online Banking portal with a premium, high-trust UI/UX. It combines the reliability of traditional banking with cutting-edge web technologies to deliver a faster, more accessible, and delightful user experience.
+
+The design focuses on **trust**, **clarity**, and **elegance**, utilizing glassmorphism, smooth micro-interactions, and a custom particle network background that symbolizes secure digital connections.
+
+## ✨ Key Features
+
+- **💎 Premium Visual Identity**: A sophisticated palette of Deep Navy (`#280071`) and Vibrant Cyan (`#00B5EF`), enhanced with modern typography (Inter).
+- **🌊 Interactive "Antigravity" Background**: A custom HTML5 Canvas particle system that reacts fluidly to mouse movements, creating an immersive atmosphere.
+- **🔐 Secure Login Module**: A prominent, glass-morphic login interface that emphasizes security and ease of access.
+- **📱 Fully Responsive**: A mobile-first architecture that adapts seamlessly to any device, from smartphones to 4K displays.
+- **⚡ Blazing Fast Performance**: Built on Vite and React for instant load times and silky-smooth transitions (60fps).
+- **🧩 Expanded Ecosystem**: Integrated sections for **YONO**, **Corporate Banking**, and **Retail Products**, showcasing the full breadth of SBI's offerings.
 
 ## 🛠️ Tech Stack
 
--   **Framework**: [React](https://react.dev/)
--   **Build Tool**: [Vite](https://vitejs.dev/)
--   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
--   **Typography**: [Google Fonts](https://fonts.google.com/) (Inter & Poppins)
--   **Animation**: Native HTML5 Canvas + CSS Keyframes
+- **Framework**: [React 18](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/) + HTML5 Canvas
+- **Icons**: [Lucide React](https://lucide.dev/)
 
----
+## ⚡ Getting Started
 
-## 🚀 Getting Started
-
-Follow these instructions to get a copy of the project up and running on your local machine.
+Follow these simple steps to run the project locally.
 
 ### Prerequisites
 
--   [Node.js](https://nodejs.org/) (v16 or higher)
--   npm (comes with Node.js)
+- Node.js (v16 or higher)
+- npm or yarn
 
 ### Installation
 
-1.  **Clone the repository** (or download the source code):
+1.  **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/dine-flow.git
-    cd dine-flow
+    git clone https://github.com/yourusername/sbi-redesign.git
+    cd sbi-redesign
     ```
 
-2.  **Install Dependencies**:
+2.  **Install dependencies**
     ```bash
     npm install
     ```
 
-### 🏃‍♂️ Running the Application
+3.  **Run the development server**
+    ```bash
+    npm run dev
+    ```
 
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open your browser and navigate to:
-👉 **[http://localhost:5173](http://localhost:5173)**
-
-The page will reload automatically if you edit any files.
-
-### 📦 Building for Production
-
-To create a production-ready build:
-
-```bash
-npm run build
-```
-
-The output will be in the `dist/` directory, ready to be deployed to Vercel, Netlify, or any static host.
-
----
+4.  **Open in Browser**
+    Visit `http://localhost:5173` to view the application.
 
 ## 📂 Project Structure
 
 ```
-dine-flow/
+sbi-redesign/
 ├── src/
-│   ├── components/
-│   │   ├── DineFlow/       # Landing page sections (Hero, Features, Pricing, etc.)
-│   │   └── DotGrid.jsx     # The core canvas animation component
-│   ├── App.jsx             # Main application component
-│   └── index.css           # Global styles & Tailwind directives
-├── public/                 # Static assets
-└── package.json            # Project dependencies
+│   ├── components/         # Reusable UI components
+│   │   ├── Header.jsx      # Navigation & Logo
+│   │   ├── Hero.jsx        # Landing section with Login
+│   │   ├── LoginCard.jsx   # Interactive login module
+│   │   ├── BackgroundAnimation.jsx # Custom canvas particles
+│   │   └── ...
+│   ├── App.jsx            # Main layout assembly
+│   └── index.css          # Global styles & Tailwind directives
+├── public/                # Static assets
+└── tailwind.config.js     # Design system configuration
 ```
 
-## 🤝 Contributing
+## 🤝 Contribution
 
-Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-1.  Fork the Project
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4.  Push to the Branch (`git push origin feature/AmazingFeature`)
-5.  Open a Pull Request
+Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
+**Disclaimer**: This is a conceptual redesign for educational and portfolio purposes. It is not affiliated with or endorsed by the State Bank of India. All logos and branding elements belong to their respective owners.
 
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-Developed with ❤️ by [Your Name]
+Made with 💙 for Digital India.
